@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://lakebench.in"><img src="https://img.shields.io/badge/LakeBench-lakebench.in-0F766E?style=for-the-badge" alt="LakeBench"/></a>
   <a href="https://linkedin.com/in/hunnurjirao"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://youtube.com/@rajahunnur"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://instagram.com/hunnur.ai"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -30,22 +31,22 @@ location: Bengaluru, India
 focus: [GCP, Streaming Pipelines, Healthcare AI, HIPAA/SOC2]
 ```
 
-I build and own data infrastructure **end-to-end** — pipeline design, compliance architecture, and everything in between — at [VoiceCare.ai](https://voicecare.ai), a healthcare AI startup in Bengaluru.
+I'm a data engineer in Bengaluru. I design and run the data pipelines at [VoiceCare.ai](https://voicecare.ai), a healthcare AI startup, from streaming ingestion to security and compliance.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🏗️ **First data engineering hire** — built the entire GCP data stack from zero
+🏗️ **First data engineering hire.** Built the GCP data stack from scratch.
 
-🔄 **Returned as Senior DE** — web-AI agent platform, HIPAA/SOC2, streaming pipelines
+🔄 **Back as Senior Data Engineer.** Now working on a web-AI agent platform, HIPAA/SOC2 controls and streaming pipelines.
 
 </td>
 <td width="50%" valign="top">
 
-📊 **Production battle scars** — silent corruption, late-data, schema drift, cold starts
+📊 **Most of the work is about keeping data correct.** Silent bad writes, late events, schema drift and cold starts.
 
-🎬 **Content creator** — production field guides on [YouTube](https://youtube.com/@rajahunnur) & [Instagram](https://instagram.com/hunnur.ai)
+🧪 **Built [LakeBench](https://lakebench.in)**, a free practice site for data engineers with SQL, Python, Pandas and PySpark exercises.
 
 </td>
 </tr>
@@ -103,19 +104,19 @@ I build and own data infrastructure **end-to-end** — pipeline design, complian
 <table>
 <tr>
 <td><strong>Senior Data Engineer</strong> · VoiceCare AI</td>
-<td align="right"><em>Sep 2025 – Present</em></td>
+<td align="right"><em>Sep 2025 to Present</em></td>
 </tr>
 <tr>
 <td><strong>Data Engineer 2</strong> · Pathfndr</td>
-<td align="right"><em>Jan 2025 – Aug 2025</em></td>
+<td align="right"><em>Jan 2025 to Aug 2025</em></td>
 </tr>
 <tr>
 <td><strong>Data Engineer</strong> · VoiceCare AI</td>
-<td align="right"><em>Nov 2022 – Dec 2024</em></td>
+<td align="right"><em>Nov 2022 to Dec 2024</em></td>
 </tr>
 <tr>
 <td><strong>Assoc. Software Engineer</strong> · DXC Technology</td>
-<td align="right"><em>Jun 2021 – Nov 2022</em></td>
+<td align="right"><em>Jun 2021 to Nov 2022</em></td>
 </tr>
 </table>
 
@@ -127,7 +128,7 @@ I build and own data infrastructure **end-to-end** — pipeline design, complian
 
 ⚡ **`Pub/Sub → Beam → BigQuery`** streaming with windowing, watermarks & late-data handling
 
-🔐 **Secure credential vault** — MongoDB + GCP KMS envelope encryption, zero plaintext storage
+🔐 **Secure credential vault** on MongoDB and GCP KMS envelope encryption, with no plaintext storage
 
 </td>
 <td width="50%" valign="top">
@@ -136,7 +137,7 @@ I build and own data infrastructure **end-to-end** — pipeline design, complian
 
 📉 **40% faster incident resolution** with log-based metrics & Cloud Monitoring alerts
 
-🏨 **Millions of hotel records** at Pathfndr — Pandas + PySpark on Dataproc, Elasticsearch indexing
+🏨 **Millions of hotel records** at Pathfndr, processed with Pandas and PySpark on Dataproc and indexed in Elasticsearch
 
 </td>
 </tr>
@@ -144,33 +145,12 @@ I build and own data infrastructure **end-to-end** — pipeline design, complian
 
 ---
 
-## 🧠 What I Write About
+## 🚀 Project
 
-> *"A streaming pipeline that stays alive is NOT the same thing as a streaming pipeline that is correct."*
-
-I write **production field guides** — not hello-world tutorials. Real failures, real root causes, real fixes.
-
-<table>
-<tr>
-<td>🔴 Silent `NULL` writes in Dataflow that look healthy in monitoring</td>
-</tr>
-<tr>
-<td>🔴 Apache Beam `__init__` vs `setup()` bugs breaking distributed workers</td>
-</tr>
-<tr>
-<td>🔴 `datetime.now()` freezing at startup — corrupting hours of BigQuery queries</td>
-</tr>
-<tr>
-<td>🔴 Duplicate rows from Pub/Sub → Dataflow default settings</td>
-</tr>
-<tr>
-<td>🔴 Vertex AI cold starts flooding Pub/Sub with 40k+ unacked messages</td>
-</tr>
-</table>
+**[LakeBench](https://lakebench.in)** is a free practice platform for people learning data engineering. It has SQL, Python, Pandas and PySpark exercises that run in the browser, learning tracks, and a 45-day plan. I designed, built and launched it on my own.
 
 <p align="center">
-  <a href="https://youtube.com/@rajahunnur"><img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://instagram.com/hunnur.ai"><img src="https://img.shields.io/badge/Follow%20on%20Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://lakebench.in"><img src="https://img.shields.io/badge/Try%20LakeBench-lakebench.in-0F766E?style=for-the-badge" alt="Try LakeBench"/></a>
 </p>
 
 ---
@@ -181,8 +161,8 @@ I write **production field guides** — not hello-world tutorials. Real failures
 <tr>
 <td width="60%">
 
-🎓 **B.Tech** — Electrical, Electronics & Communications Engineering
-<br/><sub>GITAM Deemed University · 2017–2021</sub>
+🎓 **B.Tech**, Electrical, Electronics & Communications Engineering
+<br/><sub>GITAM Deemed University · 2017 to 2021</sub>
 
 </td>
 <td width="40%">
@@ -233,7 +213,7 @@ I write **production field guides** — not hello-world tutorials. Real failures
 
 ## 📬 Let's Connect
 
-I'm open to **senior data engineering roles** at product-driven companies where data infrastructure is a core investment — not an afterthought.
+I'm open to **senior data engineering roles** at product-driven companies where data infrastructure is a core investment, not an afterthought.
 
 <br/>
 
